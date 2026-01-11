@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles */
+
+body {
+  /* Taken from SVGBackgrounds.com */
+  background-color: #ffaa00;
+  background-image: url(./assets/abstract-navy-red-background.webp);
+  background-attachment: fixed;
+  background-size: cover;
+}
